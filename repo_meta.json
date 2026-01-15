@@ -1,0 +1,7 @@
+{
+  "name": "virtual-camera-toggle",
+  "description": "Scripts for toggling virtual camera with optional AI background removal",
+  "topics": ["camera", "obs", "virtual-camera", "background-removal", "python"],
+  "private": false,
+  "homepage": "https://ckrest.dev/projects/virtual-camera-toggle/"
+}
